@@ -1,0 +1,22 @@
+{
+  "name": "Nails_by_thalena",
+  "short_name": "Nails_by_tha",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/nailsbythalena/",
+  "scope": "/nailsbythalena/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/nailsbythalena/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/nailsbythalena/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
